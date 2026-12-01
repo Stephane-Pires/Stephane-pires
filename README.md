@@ -44,7 +44,7 @@ Over the past 7 years, I've built SaaS products across the stack, from frontend 
 
 - Meticulously drafting and documenting specifications before writing code.
 - Strong advocate for creating POC (Proof of Concept) projects to evaluate libraries and ideas before integrating them into production systems.
-- Measure first mindset
+- Measure-first mindset: gathering data and feedback before optimizing or making product decisions.
 
 ## 💻 Key Projects
 
@@ -67,4 +67,4 @@ _Still curious? I’m also working on a more ambitious, closed-source project. F
 - pires.stephane.pro@gmail.com
 - [Caravel (Digital garden)](https://stephanepires.com)
 
-  I’m eager to collaborate on projects at the intersection of technology and social good. Let’s connect and create a sustainable future together! 🌍
+I'm always happy to talk product, engineering, and how to build things people love using. Let's connect!
