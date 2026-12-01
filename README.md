@@ -1,10 +1,10 @@
-👋 Hi, I'm Stéphane Pires, a passionate Software Engineer driven by the vision of leveraging technology to address environmental challenges. Focused on sustainable innovation, I aim to create impactful solutions that make a difference.
+👋 Hi, I'm Stéphane Pires, a passionate Software Engineer who loves turning product challenges into experiences people connect with. I aim to build solutions that are both useful and memorable.
 
 ## 🙋 About Me
 
-With a background in IT engineering, I bring together discipline, strategic vision, and technical expertise to design and build cutting-edge software solutions. My passion lies in crafting technology that doesn’t just solve problems but also creates opportunities to tackle the pressing environmental challenges of our time.
+With a background in IT engineering, I bring together discipline, strategic vision, and technical expertise to design and build cutting-edge software solutions. My passion lies in crafting technology that doesn't just solve problems but also creates product experiences people enjoy and come back to.
 
-Currently, my primary area of expertise revolves around potable water systems, with a focus on Non-Revenue Water (NRW)—an essential field in improving water efficiency and sustainability. However, my interests and capabilities extend beyond this domain.
+Over the past 7 years, I've built SaaS products across the stack, from frontend to backend, in domains ranging from potable water networks (Non-Revenue Water) to compensation benchmarking.
 
 ## ⌨️ Technical Skills
 
@@ -17,7 +17,7 @@ Currently, my primary area of expertise revolves around potable water systems, w
 
 - Frontend : Svelte, React
 - Meta-Framework : Sveltekit, Next.js
-- Backend : Nest.js, Node.js, FastAPI
+- Backend : Node.js, FastAPI
 
 ### Tools & Platforms
 
@@ -44,6 +44,7 @@ Currently, my primary area of expertise revolves around potable water systems, w
 
 - Meticulously drafting and documenting specifications before writing code.
 - Strong advocate for creating POC (Proof of Concept) projects to evaluate libraries and ideas before integrating them into production systems.
+- Measure first mindset
 
 ## 💻 Key Projects
 
@@ -51,12 +52,13 @@ Currently, my primary area of expertise revolves around potable water systems, w
 - [Caravel](https://github.com/Stephane-Pires/caravel) : A platform hosting my blog and CV, showcasing my technical insights and professional journey.
 - [Ventus](https://github.com/Stephane-Pires/ventus) : A hosted slide deck framework aimed at accelerating presentation creation.
 
-_Still curious? I’m also working on a more ambitious, closed-source project related to real estate. Feel free to reach out if you’d like to learn more!_
+_Still curious? I’m also working on a more ambitious, closed-source project. Feel free to reach out if you’d like to learn more!_
 
 ## 📋 Professional Goals
 
-- Continue building web-based mapping solutions using cutting-edge technologies.
-- Create impactful engineering solutions to address environmental challenges.
+- Keep building across platforms (web, mobile, and beyond) using cutting-edge technologies.
+- Create product experiences that people remember and come back to.
+- Design impactful engineering solutions to product challenges.
 - Build and mentor a strong, growth-oriented team, empowering individuals to achieve their professional objectives.
 
 ## 📨 Connect with Me
