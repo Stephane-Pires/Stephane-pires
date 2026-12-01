@@ -50,9 +50,7 @@ Over the past 7 years, I've built SaaS products across the stack, from frontend 
 
 - [Abracadabra](https://github.com/Stephane-Pires/abracadabra) : A project designed to document and provision my engineering environment using Ansible and Bash scripts.
 - [Caravel](https://github.com/Stephane-Pires/caravel) : A platform hosting my blog and CV, showcasing my technical insights and professional journey.
-- [Ventus](https://github.com/Stephane-Pires/ventus) : A hosted slide deck framework aimed at accelerating presentation creation.
-
-_Still curious? I’m also working on a more ambitious, closed-source project. Feel free to reach out if you’d like to learn more!_
+- [Faraway Solver](https://faraway-solver.com/) : A solver for Faraway manage and compute the score of your games 
 
 ## 📋 Professional Goals
 
