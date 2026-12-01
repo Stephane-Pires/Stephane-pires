@@ -63,6 +63,6 @@ _Still curious? I’m also working on a more ambitious, closed-source project re
 
 - [Linkedin](https://www.linkedin.com/in/stephane-pires/)
 - pires.stephane.pro@gmail.com
-- [Caravel (Digital garden](https://stephanepires.com)
+- [Caravel (Digital garden)](https://stephanepires.com)
 
   I’m eager to collaborate on projects at the intersection of technology and social good. Let’s connect and create a sustainable future together! 🌍
