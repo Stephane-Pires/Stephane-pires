@@ -8,64 +8,29 @@ Early adopter of AI for coding. I write my own rules to keep coding agents under
 
 Over the past 7 years, I've built SaaS products across the stack, from frontend to backend.
 
+## 🧭 How I Work
 
-## ⌨️ Technical Skills
-
-### Languages
-
-- TypeScript
-- Python
-
-### Frameworks & Libraries
-
-- Frontend : Svelte, React
-- Meta-Framework : Sveltekit, Next.js
-- Backend : Node.js, FastAPI
-
-### Tools & Platforms
-
-- Tools : Docker, Terraform
-- Cloud : GitHub, Vercel, AWS
-
-### Data Science & AI
-
-- ETL (Extract, Transform, Load)
-- RAG (Retrieval-Augmented Generation)
-- Computer Vision
-
-### Testing
-
-- Vitest
-- Playwright
-- Storybook
-
-### Style
-
-- Tailwind
-
-### Engineering Practices
-
-- Meticulously drafting and documenting specifications before writing code.
-- Strong advocate for creating POC (Proof of Concept) projects to evaluate libraries and ideas before integrating them into production systems.
-- Measure-first mindset: gathering data and feedback before optimizing or making product decisions.
+- Spec before code.
+- Prototype before committing to a library or an idea.
+- Measure before optimising or deciding.
 
 ## 💻 Key Projects
 
-- [Abracadabra](https://github.com/Stephane-Pires/abracadabra) : A project designed to document and provision my engineering environment using Ansible and Bash scripts.
-- [Caravel](https://github.com/Stephane-Pires/caravel) : A platform hosting my blog and CV, showcasing my technical insights and professional journey.
-- [Faraway Solver](https://faraway-solver.com/) : A solver for Faraway manage and compute the score of your games 
+- [Faraway Solver](https://faraway-solver.com/): a web app that uses computer vision to score and keep the history of Faraway board game sessions.
+- [Caravel](https://github.com/Stephane-Pires/caravel): my site and logbook, at [stephanepires.com](https://stephanepires.com).
+- [Abracadabra](https://github.com/Stephane-Pires/abracadabra): sets up a new Mac from scratch with Ansible and Bash.
 
-## 📋 Professional Goals
+## ⌨️ Stack
 
-- Keep building across platforms (web, mobile, and beyond) using cutting-edge technologies.
-- Create product experiences that people remember and come back to.
-- Design impactful engineering solutions to product challenges.
-- Build and mentor a strong, growth-oriented team, empowering individuals to achieve their professional objectives.
+- **Languages:** TypeScript, Python
+- **Frontend:** React, Next.js, Svelte, SvelteKit, Tailwind
+- **Backend:** Node.js, NestJS, FastAPI, PostgreSQL
+- **Cloud and tooling:** AWS, Vercel, Terraform, Docker
+- **Testing:** Vitest, Playwright, Storybook
+- **AI:** Claude Code, Codex, RAG, computer vision
 
-## 📨 Connect with Me
+## 📨 Contact
 
-- [Linkedin](https://www.linkedin.com/in/stephane-pires-product-engineer/)
+- [Book a call](https://stephanepires.com/pourparler)
+- [LinkedIn](https://www.linkedin.com/in/stephane-pires-product-engineer/)
 - pires.stephane.pro@gmail.com
-- [Caravel (Digital garden)](https://stephanepires.com)
-
-I'm always happy to talk product, engineering, and how to build things people love using. Let's connect!
