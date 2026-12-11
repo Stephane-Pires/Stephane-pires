@@ -1,10 +1,13 @@
-👋 Hi, I'm Stéphane Pires, a passionate Software Engineer who loves turning product challenges into experiences people connect with. I aim to build solutions that are both useful and memorable.
+👋 Hi, I'm Stéphane, a product engineer in Paris. I build products people can rely on and come back to, and I own them from the user's problem to how they perform in production.
 
 ## 🙋 About Me
 
-With a background in IT engineering, I bring together discipline, strategic vision, and technical expertise to design and build cutting-edge software solutions. My passion lies in crafting technology that doesn't just solve problems but also creates product experiences people enjoy and come back to.
+User first, always. I set sail early, so we learn how people really use the product, and I measure what holds for them.
 
-Over the past 7 years, I've built SaaS products across the stack, from frontend to backend, in domains ranging from potable water networks (Non-Revenue Water) to compensation benchmarking.
+Early adopter of AI for coding. I write my own rules to keep coding agents under control and the bar high, and I enforce them with linting.
+
+Over the past 7 years, I've built SaaS products across the stack, from frontend to backend, in domains ranging from drinking-water networks to compensation benchmarking.
+
 
 ## ⌨️ Technical Skills
 
@@ -61,7 +64,7 @@ Over the past 7 years, I've built SaaS products across the stack, from frontend 
 
 ## 📨 Connect with Me
 
-- [Linkedin](https://www.linkedin.com/in/stephane-pires/)
+- [Linkedin](https://www.linkedin.com/in/stephane-pires-product-engineer/)
 - pires.stephane.pro@gmail.com
 - [Caravel (Digital garden)](https://stephanepires.com)
 
