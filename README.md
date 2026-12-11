@@ -6,7 +6,7 @@ User first, always. I set sail early, so we learn how people really use the prod
 
 Early adopter of AI for coding. I write my own rules to keep coding agents under control and the bar high, and I enforce them with linting.
 
-Over the past 7 years, I've built SaaS products across the stack, from frontend to backend, in domains ranging from drinking-water networks to compensation benchmarking.
+Over the past 7 years, I've built SaaS products across the stack, from frontend to backend.
 
 
 ## ⌨️ Technical Skills
